@@ -35,11 +35,11 @@ function initConnGrid(){
     // School leadership
     {cat:"blue", role:"VP of Marketing", org:"Jewelry Making Club", desc:"Designed all promo materials and ran advertising strategy — posts reached 20k+ views."},
     {cat:"blue", role:"Freshman Mentor Leader", org:"Link Crew", desc:"Mentored 300+ incoming freshmen through their transition to high school."},
-    {cat:"blue", role:"CCC Committee Chair", org:"Octagon", desc:"Led a fundraising auction benefiting the Leukemia & Lymphoma Society."},
-    {cat:"blue", role:"Varsity Member", org:"Speech & Debate", desc:"Competed at tournaments across the Bay Area, including the Cal Invitational at UC Berkeley."},
+    {cat:"blue", role:"Varsity Player", org:"Field Hockey", desc:"Center defense/midfielder — Most Valuable Defense (x2), All-League, and Golden Stick awards."},
+    {cat:"blue", role:"Lead", org:"Speech & Debate", desc:"Competed at tournaments across the Bay Area, including the Cal Invitational at UC Berkeley."},
 
-    // Athletics & camp
-    {cat:"purple", role:"Varsity Player", org:"Field Hockey", desc:"Center defense/midfielder — Most Valuable Defense (x2), All-League, and Golden Stick awards."},
+    // Community
+    {cat:"purple", role:"CCC Committee Chair", org:"Octagon", desc:"Led a fundraising auction benefiting the Leukemia & Lymphoma Society."},
     {cat:"purple", role:"Cabin Leader", org:"Walden West", desc:"Supervised and mentored 5th graders through a week-long science camp."},
   ];
 

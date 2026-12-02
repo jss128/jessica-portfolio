@@ -27,19 +27,20 @@ function initConnGrid(){
     {cat:"yellow", role:"Coding Instructor", org:"Code Ninjas", desc:"250+ hours teaching intro coding and STEM to kids ages 6–7, adapting lessons on the fly."},
 
     // Business & marketing (DECA + internships)
-    {cat:"green", role:"Healthcare IT Campaign", org:"DECA — R4 Solutions", desc:"35-week marketing plan: 73% traffic growth, 530+ leads, 3.8x ROI. Placed 1st in state."},
+    {cat:"green", role:"Project Manager", org:"DECA — R4 Solutions", desc:"35-week marketing plan: 73% traffic growth, 530+ leads, 3.8x ROI. Placed 1st in state."},
     {cat:"green", role:"Project Manager", org:"DECA — BayROC", desc:"Led a nonprofit recycling campaign to a 41% increase in self-reported reuse behavior."},
-    {cat:"green", role:"Marketing Intern", org:"Path Mentors", desc:"Generated 5+ leads a week for college workshops through consistent in-person outreach."},
-    {cat:"green", role:"Creative Team Officer", org:"WAI Nonprofit", desc:"Created social content raising wildfire awareness with a team of 8, driving engagement."},
+    {cat:"green", role:"Lead Marketing Intern", org:"Path Mentors", desc:"Generated 5+ leads a week for college workshops through consistent in-person outreach."},
+    {cat:"green", role:"VP of Marketing", org:"Jewelry Making Club", desc:"Designed all promo materials and ran advertising strategy — posts reached 20k+ views."},
 
     // School leadership
-    {cat:"blue", role:"VP of Marketing", org:"Jewelry Making Club", desc:"Designed all promo materials and ran advertising strategy — posts reached 20k+ views."},
+    {cat:"blue", role:"Creative Team Lead", org:"GenerationShe", desc:"Led creative team @ UIUC, designing social media and event graphics that strengthened the chapter's brand."},
     {cat:"blue", role:"Freshman Mentor Leader", org:"Link Crew", desc:"Mentored 300+ incoming freshmen through their transition to high school."},
     {cat:"blue", role:"Varsity Player", org:"Field Hockey", desc:"Center defense/midfielder — Most Valuable Defense (x2), All-League, and Golden Stick awards."},
-    {cat:"blue", role:"Lead", org:"Speech & Debate", desc:"Competed at tournaments across the Bay Area, including the Cal Invitational at UC Berkeley."},
+    {cat:"blue", role:"Varsity Member", org:"Speech & Debate", desc:"Competed at tournaments across the Bay Area, including the Cal Invitational at UC Berkeley."},
 
     // Community
     {cat:"purple", role:"CCC Committee Chair", org:"Octagon", desc:"Led a fundraising auction benefiting the Leukemia & Lymphoma Society."},
+    {cat:"purple", role:"Creative Team Officer", org:"WAI Nonprofit", desc:"Created social content raising wildfire awareness with a team of 8, driving engagement."},
     {cat:"purple", role:"Cabin Leader", org:"Walden West", desc:"Supervised and mentored 5th graders through a week-long science camp."},
   ];
 

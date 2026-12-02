@@ -30,17 +30,18 @@ function initConnGrid(){
     {cat:"green", role:"Project Manager", org:"DECA — R4 Solutions", desc:"35-week marketing plan: 73% traffic growth, 530+ leads, 3.8x ROI. Placed 1st in state."},
     {cat:"green", role:"Project Manager", org:"DECA — BayROC", desc:"Led a nonprofit recycling campaign to a 41% increase in self-reported reuse behavior."},
     {cat:"green", role:"Lead Marketing Intern", org:"Path Mentors", desc:"Generated 5+ leads a week for college workshops through consistent in-person outreach."},
-    {cat:"green", role:"VP of Marketing", org:"Jewelry Making Club", desc:"Designed all promo materials and ran advertising strategy — posts reached 20k+ views."},
+    {cat:"green", role:"Founder", org:"NailsbyJessi", desc:"Founded and run a custom press-on nail business, designing nail sets, branding, and Instagram content to attract and serve clients."},
 
     // School leadership
     {cat:"blue", role:"Creative Team Lead", org:"GenerationShe", desc:"Led creative team @ UIUC, designing social media and event graphics that strengthened the chapter's brand."},
-    {cat:"blue", role:"Freshman Mentor Leader", org:"Link Crew", desc:"Mentored 300+ incoming freshmen through their transition to high school."},
+    {cat:"blue", role:"VP of Marketing", org:"Jewelry Making Club", desc:"Designed all promo materials and ran advertising strategy — posts reached 20k+ views and 100% of profits went towards supporting Taarika Foundation, a childrens' mental health non-profit"},
     {cat:"blue", role:"Varsity Player", org:"Field Hockey", desc:"Center defense/midfielder — Most Valuable Defense (x2), All-League, and Golden Stick awards."},
     {cat:"blue", role:"Varsity Member", org:"Speech & Debate", desc:"Competed at tournaments across the Bay Area, including the Cal Invitational at UC Berkeley."},
 
     // Community
     {cat:"purple", role:"CCC Committee Chair", org:"Octagon", desc:"Led a fundraising auction benefiting the Leukemia & Lymphoma Society."},
     {cat:"purple", role:"Creative Team Officer", org:"WAI Nonprofit", desc:"Created social content raising wildfire awareness with a team of 8, driving engagement."},
+    {cat:"purple", role:"Freshman Mentor Leader", org:"Link Crew", desc:"Mentored 300+ incoming freshmen through their transition to high school."},
     {cat:"purple", role:"Cabin Leader", org:"Walden West", desc:"Supervised and mentored 5th graders through a week-long science camp."},
   ];
 
